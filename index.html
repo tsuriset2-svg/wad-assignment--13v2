@@ -1,0 +1,21 @@
+<html ng-app="">
+<head>
+<script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+<style>body{font-family:sans-serif}</style>
+</head>
+<body>
+Name: <input ng-model="name">
+<h3>Hello {{name}}</h3>
+<br>
+<form name="f" ng-submit="submitted=true">
+
+Email: <input type="email" name="mail" ng-model="email" required>
+
+<input type="submit" value="Submit">
+
+<p ng-show="submitted && f.mail.$valid">Valid Email</p>
+<p ng-show="submitted && f.mail.$invalid">Invalid Email</p>
+
+</form>
+</body>
+</html>
